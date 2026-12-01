@@ -3,7 +3,7 @@ module github.com/2dust/AndroidLibV2rayLite
 go 1.26.11
 
 require (
-	github.com/v2fly/v2ray-core/v5 v5.57.0
+	github.com/v2fly/v2ray-core/v5 v5.57.2
 	golang.org/x/mobile v0.0.0-20261117202452-47699113848a
 )
 
